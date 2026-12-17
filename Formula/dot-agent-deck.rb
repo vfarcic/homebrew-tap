@@ -1,35 +1,35 @@
 class DotAgentDeck < Formula
   desc "TUI dashboard for monitoring AI agent sessions"
   homepage "https://github.com/vfarcic/dot-agent-deck"
-  version "0.52.3"
+  version "0.52.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.3/dot-agent-deck-darwin-arm64"
-      sha256 "50f805ea51c4aeb4d0ee20b11775775a2d72e6bd06d2cc02f0462e5a13865c4b"
+      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.4/dot-agent-deck-darwin-arm64"
+      sha256 "71077e4c3913e49d9c502440910a843e215b9521973dd35a5034b8b82dc50f12"
     else
-      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.3/dot-agent-deck-darwin-amd64"
-      sha256 "7c42d1bfb6e12fbe41559b8d666e9100ed75cd79edc907add6f71f5ca304b7ce"
+      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.4/dot-agent-deck-darwin-amd64"
+      sha256 "d46b320c6a4ce1f4e2a647c089eaf8241001505b53684852266aaf218ea1f24d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.3/dot-agent-deck-linux-arm64"
-      sha256 "a09bbf9b370a546754f04128791327197ea01799df4a4fdd439f599eaf7f6fdb"
+      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.4/dot-agent-deck-linux-arm64"
+      sha256 "51ee38a8c09209bce3a87946d58b871f1702b6e0028c3a29ba5e4db7313a2bc1"
 
       resource "collector" do
-        url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.3/dot-agent-deck-collector-linux-arm64"
-        sha256 "7e76dc4220ba544bda7a97bbcb30626d4c1d571ade37d7694553e2aafe41c4f7"
+        url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.4/dot-agent-deck-collector-linux-arm64"
+        sha256 "1c246235bd6d664b4a90aeeb56a99798d8fcda413b8839a45458e557f644f2d4"
       end
     else
-      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.3/dot-agent-deck-linux-amd64"
-      sha256 "e88913c696f3ef417caa00b7f417291a39719b5323e5dc61be371f7722e5f0f6"
+      url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.4/dot-agent-deck-linux-amd64"
+      sha256 "b4383343f2b76d60fbde85e6996028c5b5681736986e01a4622b1ee6c5e22f31"
 
       resource "collector" do
-        url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.3/dot-agent-deck-collector-linux-amd64"
-        sha256 "d1a20b35438778a3c21a7d4b061b0eb70e8e76c42f134474a714df62d51e6552"
+        url "https://github.com/vfarcic/dot-agent-deck/releases/download/v0.52.4/dot-agent-deck-collector-linux-amd64"
+        sha256 "48e27a225fefde93d3c0b3b0e703122b513c507d2422285613b3356af72bb44f"
       end
     end
   end
